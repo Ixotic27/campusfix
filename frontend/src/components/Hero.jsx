@@ -28,9 +28,13 @@ export default function Hero() {
                     </div>
                 </div>
 
-                {/* Right side: image placeholder box */}
-                <div className="flex h-64 items-center justify-center rounded-xl border border-slate-200 bg-slate-100 text-sm text-slate-500 md:h-80">
-                    Campus image
+                {/* Right side: campus image */}
+                <div className="h-64 overflow-hidden rounded-xl border border-slate-200 bg-slate-100 md:h-80">
+                    <img
+                        src="/gehu.webp"
+                        alt="Campus building"
+                        className="h-full w-full object-cover"
+                    />
                 </div>
             </div>
         </section>
