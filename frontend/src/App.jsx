@@ -1,13 +1,15 @@
 import Navbar from './components/Navbar'
+import Footer from './components/Footer'
 import Home from './pages/Home'
 
 export default function App() {
   return (
-    <div>
+    <div className="flex min-h-screen flex-col">
       <Navbar />
-      <main>
+      <main className="flex-1">
         <Home />
       </main>
+      <Footer />
     </div>
   )
 }
